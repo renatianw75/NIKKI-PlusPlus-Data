@@ -1,4 +1,4 @@
-# nikki-data-pipeline
+# NIKKI-PlusPlus-Data
 
 Public packaged catalog data releases for **NIKKI++**.
 
