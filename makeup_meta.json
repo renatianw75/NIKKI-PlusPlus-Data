@@ -1,0 +1,17 @@
+{
+  "game_version": "3.0.2",
+  "updated_at": "2026-12-17T14:45:51.826629+00:00",
+  "counts": {
+    "total_pieces": 592,
+    "sets": 114,
+    "evolved_pieces": 210,
+    "standalone_pieces": 22,
+    "by_category": {
+      "底妆": 121,
+      "眉妆": 118,
+      "睫毛": 117,
+      "美瞳": 117,
+      "唇妆": 119
+    }
+  }
+}

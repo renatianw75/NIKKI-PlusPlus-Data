@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+
+data/
+clean_data/
+nikki5/
+
+*.zip
+*.tar.gz
+*.7z
+*.pak
+*.npz
+
+.DS_Store
+Thumbs.db
