@@ -1,11 +1,14 @@
 {
-  "game_version": "3.0.4",
-  "updated_at": "2026-12-22T06:08:13.855011+00:00",
+  "game_version": "3.0.5",
+  "updated_at": "2026-12-25T04:29:22.640398+00:00",
   "counts": {
     "clothes": 4455,
     "glow_up_variants": 2264,
     "evolution_variants": 2972,
     "suits": 364,
+    "outfit_variants": 534,
+    "outfit_images": 898,
+    "suit_makeup_links": 54,
     "palettes": 19,
     "tags": 38,
     "dyeable_clothes": 3899,
