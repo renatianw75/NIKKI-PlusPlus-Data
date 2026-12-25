@@ -10,7 +10,7 @@ This repository hosts sanitized offline catalog metadata and packaged data snaps
 
 - **Full Archive**: `nikki-data-v3.0.5.zip` (`339.91 MB` / `356,424,171` bytes)
   - SHA256: `d0c90ec1a9fb84ff45ebc2d447cf826c93c350b828ef50fd512386b6b65c6455`
-- **Incremental Patch (v3.0.4 → v3.0.5)**: `winyuanshu.zip` (`62.70 MB` / `65,746,268` bytes)
+- **Incremental Patch (v3.0.4 → v3.0.5)**: `winshu.zip` (`62.70 MB` / `65,746,268` bytes)
   - SHA256: `230ae0051b0bcb419564091356f2f14f47634290ad600fbe5455edd266292b29`
 
 ### Counts
@@ -30,7 +30,7 @@ Extracting `nikki-data-v3.0.5.zip` yields a `data/` directory containing:
 - Local images: `images.pak` (`clothes/` 9691, `details/` 4455, `makeups/` 592, `makeup_details/` 592, `outfits/` 898)
 - Precomputed caches: 7 `.npz` files (including `factor_cache_3.0.5.npz`)
 
-Extracting `winyuanshu.zip` yields `NIKKI++/data/` containing only the v3.0.4 → v3.0.5 delta:
+Extracting `winshu.zip` yields `NIKKI++/data/` containing only the v3.0.4 → v3.0.5 delta:
 
 - `meta.json`, `suits.json`, `locales/{zh,tw,en,ja}.json`, `factor_cache_3.0.5.npz`, and `images/outfits/*.webp` (898 files)
 
